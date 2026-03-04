@@ -1,0 +1,58 @@
+body{
+    background-image: url(https://media.istockphoto.com/id/1405728317/vector/global-network-connection-world-map-point-and-line-composition-concept-of-global-business.jpg?s=612x612&w=0&k=20&c=u_DZ9MwU6DFC0-TVD4qnZFmHDu2PoWYhDzppUaijv-c=);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:white;
+    height:100vh;
+    display: flex;
+     justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    gap:20px;
+    padding-top: 100px;
+}
+.box{
+    background-color:rgba(255,255,255,0.15);
+    width:100%;
+    height: auto;
+    padding: 40px;
+    margin-top :40px;
+    backdrop-filter:blur(5px);
+     webkit-backdrop-filter:blur(5px);
+     border-radius: 10px;
+     border: 1px solid rgba(255, 255, 255, 0.3);
+    
+  text-align: center; 
+
+
+}
+
+input, select {
+  width: 80%;
+  padding: 10px;
+  margin: 15px 0;   /* 👈 spacing badhao */
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+button {
+  margin: 15px 0;
+  padding: 10px 20px;
+
+  border-radius: 12px;
+  border: none;
+
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+.mouse:hover{
+  cursor: pointer;
+  color:black;
+}
